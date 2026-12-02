@@ -1,3 +1,4 @@
+
 CREATE DATABASE sales_analysis;
 use sales_analsis;
 
@@ -179,7 +180,7 @@ WHERE O.total_amount >(
   AVG(total_amount) AS AVERAGE_order_value
   FROM orders;
   
-  
+  END of sales Analysis Project
   
   
   
