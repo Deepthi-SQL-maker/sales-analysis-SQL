@@ -27,6 +27,7 @@ SQL concepts Used
 .Sales_analysis.sql.sql
 Author
 Deepthi
+Project completed using MYSQL Workbench.
 
 
 
