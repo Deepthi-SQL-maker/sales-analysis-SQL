@@ -1,5 +1,5 @@
 CREATE DATABASE sales_analysis;
-use sales_analysis;
+use sales_analsis;
 
 SHOW DATABASES;
 
@@ -50,11 +50,11 @@ references customers(customer_id)
 );
 
 INSERT INTO orders VALUES
-(1001,1,'2026-01-05',45000),
-(1002,2,'2026-01-10',20000),
-(1003,3,'2026-1-15',3000),
-(1004,4,'2026-02-02',5000),
-(1005,5,'2026-02-10',1500);
+(1001,1,'2026_01_05',45000),
+(1002,2,'2026_01_10',20000),
+(1003,3,'2026_1_15',3000),
+(1004,4,'2026_02_02',5000),
+(1005,5,'2026_02_10',1500);
 
 SELECT*FROM orders;
 CREATE TABLE order_items(
@@ -179,7 +179,7 @@ WHERE O.total_amount >(
   AVG(total_amount) AS AVERAGE_order_value
   FROM orders;
   
-  --END of sales Analysis Project
+  
   
   
   
